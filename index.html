@@ -42,6 +42,13 @@ footer{background:var(--verde);color:#d1fae5;padding:28px 0 96px;margin-top:20px
 @media(min-width:720px){footer{padding-bottom:28px}}
 .resultado{font-size:1.5rem;font-weight:900;color:var(--verde);margin-top:12px;word-break:break-word}
 .aviso{background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:12px 16px}
+.cena{border-radius:20px;overflow:hidden;border:1px solid var(--linha);box-shadow:0 10px 30px rgba(11,81,56,.14);margin:0 0 22px;background:#fff7e6}
+.cena svg{display:block;width:100%;height:auto}
+.cena figcaption{background:#0b5138;color:#ecfdf5;padding:9px 14px;font-size:.92rem;font-weight:700}
+.divisor{margin:6px 0 18px;border-radius:16px;overflow:hidden;border:1px solid var(--linha)}
+.divisor svg{display:block;width:100%;height:auto}
+@media(max-width:560px){.hero{padding-top:18px}.cena figcaption{font-size:.85rem}}
+
 </style>
 </head>
 <body>
@@ -52,6 +59,58 @@ footer{background:var(--verde);color:#d1fae5;padding:28px 0 96px;margin-top:20px
 
 <main class="wrap">
 <div class="hero" id="cotacao">
+
+<figure class="cena" aria-label="Ilustração original do rio Amazonas com açaizeiros e cafezal">
+<svg viewBox="0 0 1200 380" role="img" aria-labelledby="cenaTitulo cenaDesc" preserveAspectRatio="xMidYMid slice">
+<title id="cenaTitulo">Rio Amazonas, açaizeiros e cafezal</title>
+<desc id="cenaDesc">Céu quente, rio largo, margem verde, palmeiras de açaí, cafezal com frutos vermelhos e um barco amazônico.</desc>
+<defs>
+<linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fde68a"/><stop offset=".55" stop-color="#fed7aa"/><stop offset="1" stop-color="#fef3c7"/></linearGradient>
+<linearGradient id="rio" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset=".45" stop-color="#0284c7"/><stop offset="1" stop-color="#075985"/></linearGradient>
+<linearGradient id="mata" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15803d"/><stop offset="1" stop-color="#14532d"/></linearGradient>
+<g id="acai">
+<path d="M0 0 C-4-70-2-130 8-190" fill="none" stroke="#78716c" stroke-width="10" stroke-linecap="round"/>
+<g fill="none" stroke="#15803d" stroke-width="9" stroke-linecap="round">
+<path d="M8-190 C-55-225-105-220-145-185"/><path d="M8-190 C-35-240-80-255-125-240"/>
+<path d="M8-190 C15-250 45-275 90-280"/><path d="M8-190 C60-230 110-230 150-200"/>
+<path d="M8-190 C55-205 95-190 125-155"/><path d="M8-190 C-45-205-90-190-120-150"/>
+</g>
+<g fill="#3b0764"><circle cx="-8" cy="-172" r="9"/><circle cx="10" cy="-164" r="9"/><circle cx="26" cy="-174" r="8"/><circle cx="2" cy="-150" r="8"/><circle cx="20" cy="-146" r="7"/></g>
+</g>
+<g id="cafe">
+<path d="M0 0 C0-35-4-58-18-82 M0 0 C2-38 10-62 28-84 M0 0 L0-70" fill="none" stroke="#57534e" stroke-width="7" stroke-linecap="round"/>
+<g fill="#166534"><ellipse cx="-38" cy="-82" rx="42" ry="24" transform="rotate(-18 -38 -82)"/><ellipse cx="38" cy="-86" rx="44" ry="25" transform="rotate(16 38 -86)"/><ellipse cx="0" cy="-108" rx="46" ry="27"/></g>
+<g fill="#dc2626"><circle cx="-42" cy="-76" r="7"/><circle cx="-18" cy="-96" r="7"/><circle cx="8" cy="-82" r="7"/><circle cx="34" cy="-98" r="7"/><circle cx="52" cy="-76" r="6"/><circle cx="-4" cy="-118" r="6"/></g>
+</g>
+</defs>
+<rect width="1200" height="380" fill="url(#ceu)"/>
+<circle cx="1015" cy="72" r="44" fill="#f59e0b"/><circle cx="1015" cy="72" r="66" fill="#fbbf24" opacity=".28"/>
+<g fill="#fff7ed" opacity=".9"><ellipse cx="210" cy="66" rx="92" ry="24"/><ellipse cx="275" cy="54" rx="64" ry="20"/><ellipse cx="720" cy="52" rx="105" ry="22"/><ellipse cx="795" cy="42" rx="62" ry="17"/></g>
+<path d="M0 190 Q150 128 310 176 T650 164 T980 178 T1200 150 V255 H0 Z" fill="url(#mata)"/>
+<g fill="#166534" opacity=".85"><circle cx="90" cy="178" r="48"/><circle cx="205" cy="160" r="58"/><circle cx="360" cy="178" r="50"/><circle cx="540" cy="158" r="62"/><circle cx="720" cy="176" r="52"/><circle cx="900" cy="158" r="60"/><circle cx="1080" cy="176" r="54"/></g>
+<path d="M0 238 Q220 214 430 236 T850 232 T1200 224 V380 H0 Z" fill="url(#rio)"/>
+<g fill="none" stroke="#bae6fd" stroke-width="6" stroke-linecap="round" opacity=".85">
+<path d="M70 292 q45-16 90 0 t90 0"/><path d="M390 322 q45-16 90 0 t90 0"/><path d="M760 292 q45-16 90 0 t90 0"/><path d="M180 348 q45-16 90 0 t90 0"/><path d="M880 344 q45-16 90 0 t90 0"/>
+</g>
+<g transform="translate(585 252)">
+<path d="M-105 28 L105 28 L72 58 L-70 58 Z" fill="#92400e"/>
+<rect x="-58" y="-18" width="116" height="46" rx="8" fill="#fff7ed"/>
+<path d="M-72-18 L0-52 L72-18 Z" fill="#b45309"/>
+<rect x="-38" y="-8" width="24" height="24" rx="4" fill="#075985"/><rect x="8" y="-8" width="24" height="24" rx="4" fill="#075985"/>
+<path d="M-125 66 q40 14 80 0 t80 0 t80 0" fill="none" stroke="#e0f2fe" stroke-width="6" stroke-linecap="round"/>
+</g>
+<use href="#acai" transform="translate(118 352) scale(.82)"/>
+<use href="#acai" transform="translate(238 366) scale(.58)"/>
+<use href="#acai" transform="translate(1058 356) scale(.88)"/>
+<use href="#acai" transform="translate(945 370) scale(.55)"/>
+<path d="M0 380 L0 330 Q300 300 620 336 T1200 326 V380 Z" fill="#14532d"/>
+<use href="#cafe" transform="translate(365 378) scale(.78)"/>
+<use href="#cafe" transform="translate(485 386) scale(.62)"/>
+<use href="#cafe" transform="translate(735 382) scale(.72)"/>
+<use href="#cafe" transform="translate(845 388) scale(.56)"/>
+</svg>
+<figcaption>Da foz do Amazonas para o mundo: rio, açaizeiro e cafezal na mesma correnteza.</figcaption>
+</figure>
 <h1>Cotação real 24h por dia, 7 dias por semana, 366 dias por ano</h1>
 <p class="sub">Diga o que você precisa, a quantidade e a cidade. Buscamos preço e entrega para você.</p>
 <div class="card">
@@ -104,6 +163,16 @@ footer{background:var(--verde);color:#d1fae5;padding:28px 0 96px;margin-top:20px
 </section>
 
 <section id="painel">
+
+<div class="divisor" aria-hidden="true"><svg viewBox="0 0 1200 110" preserveAspectRatio="xMidYMid slice">
+<rect width="1200" height="110" fill="#fef3c7"/>
+<path d="M0 58 Q180 24 360 54 T720 50 T1200 42 V110 H0 Z" fill="#0284c7"/>
+<path d="M0 82 Q220 58 450 80 T900 76 T1200 70 V110 H0 Z" fill="#075985"/>
+<g fill="none" stroke="#bae6fd" stroke-width="5" stroke-linecap="round"><path d="M90 78 q35-12 70 0 t70 0"/><path d="M520 88 q35-12 70 0 t70 0"/><path d="M920 78 q35-12 70 0 t70 0"/></g>
+<g fill="#14532d"><circle cx="70" cy="42" r="34"/><circle cx="150" cy="34" r="42"/><circle cx="1050" cy="36" r="44"/><circle cx="1140" cy="46" r="34"/></g>
+<g fill="#dc2626"><circle cx="250" cy="48" r="7"/><circle cx="285" cy="38" r="7"/><circle cx="320" cy="50" r="7"/><circle cx="835" cy="44" r="7"/><circle cx="870" cy="34" r="7"/><circle cx="905" cy="46" r="7"/></g>
+<g fill="#3b0764"><circle cx="430" cy="42" r="8"/><circle cx="458" cy="34" r="8"/><circle cx="486" cy="44" r="7"/><circle cx="700" cy="40" r="8"/><circle cx="728" cy="32" r="8"/><circle cx="756" cy="42" r="7"/></g>
+</svg></div>
 <h2>Painel &amp; Câmbio</h2>
 <p class="sub">Referência pública para você decidir com informação. Preço de mercado não é preço fechado: fechamento só na cotação.</p>
 <div class="grid grid2">
@@ -152,6 +221,16 @@ footer{background:var(--verde);color:#d1fae5;padding:28px 0 96px;margin-top:20px
 </section>
 
 <section id="radar">
+
+<div class="divisor" aria-hidden="true"><svg viewBox="0 0 1200 110" preserveAspectRatio="xMidYMid slice">
+<rect width="1200" height="110" fill="#fef3c7"/>
+<path d="M0 58 Q180 24 360 54 T720 50 T1200 42 V110 H0 Z" fill="#0284c7"/>
+<path d="M0 82 Q220 58 450 80 T900 76 T1200 70 V110 H0 Z" fill="#075985"/>
+<g fill="none" stroke="#bae6fd" stroke-width="5" stroke-linecap="round"><path d="M90 78 q35-12 70 0 t70 0"/><path d="M520 88 q35-12 70 0 t70 0"/><path d="M920 78 q35-12 70 0 t70 0"/></g>
+<g fill="#14532d"><circle cx="70" cy="42" r="34"/><circle cx="150" cy="34" r="42"/><circle cx="1050" cy="36" r="44"/><circle cx="1140" cy="46" r="34"/></g>
+<g fill="#dc2626"><circle cx="250" cy="48" r="7"/><circle cx="285" cy="38" r="7"/><circle cx="320" cy="50" r="7"/><circle cx="835" cy="44" r="7"/><circle cx="870" cy="34" r="7"/><circle cx="905" cy="46" r="7"/></g>
+<g fill="#3b0764"><circle cx="430" cy="42" r="8"/><circle cx="458" cy="34" r="8"/><circle cx="486" cy="44" r="7"/><circle cx="700" cy="40" r="8"/><circle cx="728" cy="32" r="8"/><circle cx="756" cy="42" r="7"/></g>
+</svg></div>
 <h2>Radar Correnteza</h2>
 <div class="grid grid3">
 <div class="passo"><h3>Cripto e criptoativos</h3><p>Preços de referência no painel acima, fonte CoinGecko. Cripto oscila forte: estude antes, nunca invista o que não pode perder.</p></div>

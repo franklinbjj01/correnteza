@@ -180,10 +180,10 @@ footer{background:var(--verde);color:#d1fae5;padding:28px 0 96px;margin-top:20px
 <h3>Referência pública</h3>
 <table class="tabela">
 <tr><th>Item</th><th>Referência</th></tr>
-<tr><td>Café (contrato KC)</td><td id="cafeRef">aguardando atualização</td></tr>
+<tr><td>Café (referência CFD)</td><td id="cafeRef">aguardando atualização</td></tr>
 <tr><td>Açaí kg (mercado)</td><td id="acaiRef">aguardando atualização</td></tr>
-<tr><td>Boi (contrato LE)</td><td id="boiRef">aguardando atualização</td></tr>
-<tr><td>Soja (contrato ZS)</td><td id="sojaRef">aguardando atualização</td></tr>
+<tr><td>Boi vivo (referência CFD)</td><td id="boiRef">aguardando atualização</td></tr>
+<tr><td>Soja (referência CFD)</td><td id="sojaRef">aguardando atualização</td></tr>
 <tr><td>S&amp;P 500</td><td id="spRef">aguardando atualização</td></tr>
 <tr><td>Dow Jones</td><td id="dowRef">aguardando atualização</td></tr>
 <tr><td>Nasdaq</td><td id="nasRef">aguardando atualização</td></tr>
@@ -194,9 +194,9 @@ footer{background:var(--verde);color:#d1fae5;padding:28px 0 96px;margin-top:20px
 <p class="fonte" id="painelFonte">Fontes: TradingView (commodities e índices, gráfico ao vivo abaixo) e CoinGecko (cripto), consultadas no seu navegador. Açaí de mercado sem fonte pública confiável: mostramos aguardando em vez de inventar número.</p>
 <div class="tradingview-widget-container" id="tvPainel" aria-label="Gráfico ao vivo TradingView: café, boi, soja e índices"><div class="tradingview-widget-container__widget"></div>
 <script src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>
-{"symbols":[{"proName":"ICEUS:KC1!","title":"Café KC"},{"proName":"CME:LE1!","title":"Boi LE"},{"proName":"CBOT:ZS1!","title":"Soja ZS"},{"proName":"SP:SPX","title":"S&P 500"},{"proName":"DJ:DJI","title":"Dow Jones"},{"proName":"NASDAQ:NDX","title":"Nasdaq"}],"showSymbolLogo":false,"colorTheme":"light","isTransparent":true,"displayMode":"adaptive","locale":"br"}
+{"symbols":[{"proName":"CAPITALCOM:COFFEE","title":"Café (CFD)"},{"proName":"CAPITALCOM:LIVECATTLE","title":"Boi vivo (CFD)"},{"proName":"CAPITALCOM:SOYBEAN","title":"Soja (CFD)"},{"proName":"FOREXCOM:SPXUSD","title":"S&P 500"},{"proName":"FOREXCOM:US30","title":"Dow Jones"},{"proName":"FOREXCOM:NSXUSD","title":"Nasdaq 100"}],"showSymbolLogo":false,"colorTheme":"light","isTransparent":true,"displayMode":"adaptive","locale":"br"}
 </script></div>
-<p class="fonte">Gráfico/fita: TradingView, dados de mercado com atraso conforme a bolsa. Consultado em <span id="tvHora">agora</span>.</p>
+<p class="fonte">Fita: TradingView, referências CFD/índices liberadas no widget público (contratos futuros KC/LE/ZS não são liberados nele), dados com atraso conforme a fonte. Consultado em <span id="tvHora">agora</span>.</p>
 </div>
 <div class="preco-correnteza">
 <h3>Preço Correnteza</h3>

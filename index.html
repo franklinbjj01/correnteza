@@ -185,18 +185,16 @@ footer{background:var(--verde);color:#d1fae5;padding:28px 0 96px;margin-top:20px
 <h3>Referência pública</h3>
 <table class="tabela">
 <tr><th>Item</th><th>Referência</th></tr>
-<tr><td>Café (referência CFD)</td><td id="cafeRef">aguardando atualização</td></tr>
-<tr><td>Açaí kg (mercado)</td><td id="acaiRef">aguardando atualização</td></tr>
-<tr><td>Boi vivo (referência CFD)</td><td id="boiRef">aguardando atualização</td></tr>
-<tr><td>Soja (referência CFD)</td><td id="sojaRef">aguardando atualização</td></tr>
-<tr><td>S&amp;P 500</td><td id="spRef">aguardando atualização</td></tr>
-<tr><td>Dow Jones</td><td id="dowRef">aguardando atualização</td></tr>
-<tr><td>Nasdaq</td><td id="nasRef">aguardando atualização</td></tr>
-<tr><td>Bitcoin</td><td id="btcRef">aguardando atualização</td></tr>
-<tr><td>Ethereum</td><td id="ethRef">aguardando atualização</td></tr>
-<tr><td>Solana</td><td id="solRef">aguardando atualização</td></tr>
+<tr><td>Café arábica tipo 6</td><td>R$ 1.690,16 / saca 60 kg</td></tr>
+<tr><td>Café conilon</td><td>R$ 824,26 / saca 60 kg</td></tr>
+<tr><td>Soja Paranaguá</td><td>R$ 165,59 / saca 60 kg</td></tr>
+<tr><td>Milho Campinas</td><td>R$ 65,73 / saca 60 kg</td></tr>
+<tr><td>Arroz em casca RS</td><td>R$ 80,63 / saca 50 kg</td></tr>
+<tr><td>Bitcoin</td><td id="btcRef">consultando…</td></tr>
+<tr><td>Ethereum</td><td id="ethRef">consultando…</td></tr>
+<tr><td>Solana</td><td id="solRef">consultando…</td></tr>
 </table>
-<p class="fonte" id="painelFonte">Fontes: TradingView (commodities e índices, gráfico ao vivo abaixo) e CoinGecko (cripto), consultadas no seu navegador. Açaí de mercado sem fonte pública confiável: mostramos aguardando em vez de inventar número.</p>
+<p class="fonte" id="painelFonte">Grãos: CEPEA/Esalq-USP, 18/12/2026, só mercadoria, sem frete, porto ou imposto. Cripto: CoinGecko ao vivo no seu navegador. Índices e commodities internacionais na fita abaixo.</p>
 <div class="tradingview-widget-container" id="tvPainel" aria-label="Gráfico ao vivo TradingView: café, boi, soja e índices"><div class="tradingview-widget-container__widget"></div>
 <script src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>
 {"symbols":[{"proName":"CAPITALCOM:COFFEE","title":"Café (CFD)"},{"proName":"CAPITALCOM:LIVECATTLE","title":"Boi vivo (CFD)"},{"proName":"CAPITALCOM:SOYBEAN","title":"Soja (CFD)"},{"proName":"FOREXCOM:SPXUSD","title":"S&P 500"},{"proName":"FOREXCOM:US30","title":"Dow Jones"},{"proName":"FOREXCOM:NSXUSD","title":"Nasdaq 100"}],"showSymbolLogo":false,"colorTheme":"light","isTransparent":true,"displayMode":"adaptive","locale":"br"}
@@ -335,7 +333,7 @@ async function cripto(){
 cripto();
 
 $('tvHora').textContent=new Date().toLocaleString('pt-BR');
-['cafeRef','boiRef','sojaRef','spRef','dowRef','nasRef'].forEach(id=>{$(id).textContent='ver fita TradingView abaixo';});
+
 </script>
 </body>
 </html>

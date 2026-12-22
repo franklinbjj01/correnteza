@@ -66,28 +66,27 @@ nav.links a:hover{color:var(--gold-3)}
 .btn-wa:hover{background:rgba(37,211,102,.12)}
 .nav .btn{min-height:46px;padding:10px 22px}
 
-/* ---------- Adriana strip (topo) ---------- */
+/* ---------- Parceiras (faixa compacta no topo) ---------- */
 .adriana-top{border-bottom:1px solid var(--line);background:linear-gradient(90deg,#0d0b06,#1a1509 55%,#0d0b06)}
-.adriana-top .wrap{display:flex;align-items:center;gap:22px;padding:16px 0;flex-wrap:wrap}
-.adriana-top .seal{
-  flex:0 0 auto;width:52px;height:52px;border-radius:50%;border:1px solid var(--gold);
-  display:grid;place-items:center;font-family:var(--serif);font-size:20px;color:var(--gold-3);
-  background:radial-gradient(circle at 35% 30%,#2a2110,#0b0a08 70%);
-}
-.adriana-top .txt{flex:1 1 260px;min-width:0}
-.adriana-top .k{font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold)}
-.adriana-top .n{font-family:var(--serif);font-size:23px;font-weight:600;line-height:1.2}
-.adriana-top .s{color:var(--muted);font-size:15px}
-.adriana-top .acts{display:flex;gap:12px;flex-wrap:wrap}
-.adriana-top .btn{min-height:46px;padding:10px 20px;font-size:13px}
 .adriana-top .wrap.partners-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;padding:0}
-.partner-mini{display:flex;flex-direction:column;align-items:flex-start;gap:14px;padding:22px 26px;min-width:0}
+.partner-mini{
+  display:flex;align-items:center;gap:12px;padding:11px 18px;min-width:0;min-height:58px;
+  text-decoration:none;color:var(--ivory);
+}
 .partner-mini:first-child{padding-left:0}
 .partner-mini:last-child{padding-right:0}
 .partner-mini + .partner-mini{border-left:1px solid var(--line-soft)}
-.adriana-top .partner-mini .txt{flex:none}
-.adriana-top .partner-mini .acts{margin-top:auto;width:100%;flex-direction:column}
-.adriana-top .partner-mini .acts .btn{width:100%}
+.partner-mini:hover .n{color:var(--gold-3)}
+.partner-mini:hover .go{transform:translateX(3px);color:var(--gold-3)}
+.adriana-top .seal{
+  flex:0 0 auto;width:36px;height:36px;border-radius:50%;border:1px solid var(--gold);
+  display:grid;place-items:center;font-family:var(--serif);font-size:14px;color:var(--gold-3);
+  background:radial-gradient(circle at 35% 30%,#2a2110,#0b0a08 70%);
+}
+.adriana-top .txt{flex:1 1 auto;min-width:0;line-height:1.25}
+.adriana-top .k{display:block;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.adriana-top .n{display:block;font-family:var(--serif);font-size:17px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:color .18s ease}
+.adriana-top .go{flex:0 0 auto;color:var(--gold);font-size:17px;transition:transform .18s ease,color .18s ease}
 .seal-lapis{background:radial-gradient(circle at 35% 30%,#24377a,#0a0f24 72%)!important}
 .seal-aquino{background:radial-gradient(circle at 35% 30%,#5b1a3a,#170812 72%)!important}
 @media (min-width:921px){.conta-rev .conta-card{order:-1}}
@@ -245,7 +244,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 30px;background:#000}
 @media (max-width:920px){
   nav.links{display:none}
   .adriana-top .wrap.partners-grid{grid-template-columns:1fr}
-  .partner-mini{padding:20px 0}
+  .partner-mini{padding:8px 0;min-height:52px}
   .partner-mini + .partner-mini{border-left:0;border-top:1px solid var(--line-soft)}
   .quote-grid,.market,.conta .wrap{grid-template-columns:1fr}
   .quote-img img{min-height:340px;max-height:440px}
@@ -263,7 +262,6 @@ footer{border-top:1px solid var(--line);padding:56px 0 30px;background:#000}
   .card .body{padding:26px 24px 30px}
   .calc{grid-template-columns:1fr}
   .conta ul{grid-template-columns:1fr}
-  .adriana-top .acts,.adriana-top .acts .btn{width:100%}
   .hero-acts .btn{flex:1 1 100%}
   .nav{gap:14px}
   .nav .btn{white-space:nowrap;font-size:13px;padding:10px 18px}
@@ -307,42 +305,30 @@ footer{border-top:1px solid var(--line);padding:56px 0 30px;background:#000}
 <!-- Parceiros da Correnteza, visíveis no topo: Adriana Pinheiro, Lazúli Consultoria e Arte de Aquino -->
 <div class="adriana-top" id="topo">
   <div class="wrap partners-grid">
-    <div class="partner-mini">
-      <div class="seal" aria-hidden="true">AP</div>
-      <div class="txt">
-        <div class="k">Contabilidade parceira</div>
-        <div class="n">Adriana Pinheiro</div>
-        <div class="s">MEI, Simples Nacional, departamento pessoal e pessoa física.</div>
-      </div>
-      <div class="acts">
-        <a class="btn btn-gold" href="https://adrianapinheirocontabilidade.github.io/" target="_blank" rel="noopener">Site da Adriana</a>
-        <a class="btn btn-wa" href="https://wa.me/5591985081140?text=Ol%C3%A1%2C%20Adriana!%20Vim%20pela%20Correnteza%20Neg%C3%B3cios%20e%20quero%20falar%20sobre%20contabilidade." target="_blank" rel="noopener">WhatsApp (91) 98508-1140</a>
-      </div>
-    </div>
-    <div class="partner-mini">
-      <div class="seal seal-lapis" aria-hidden="true">L</div>
-      <div class="txt">
-        <div class="k">Gestão de pessoas parceira</div>
-        <div class="n">Lazúli Consultoria</div>
-        <div class="s">Recrutamento, assessoria de RH e treinamento de equipes para empresas sem RH estruturado.</div>
-      </div>
-      <div class="acts">
-        <a class="btn btn-gold" href="https://lazuliconsultoria.com.br" target="_blank" rel="noopener">Site da Lazúli</a>
-        <a class="btn btn-ghost" href="#lazuli">Ver os serviços</a>
-      </div>
-    </div>
-    <div class="partner-mini">
-      <div class="seal seal-aquino" aria-hidden="true">AA</div>
-      <div class="txt">
-        <div class="k">Arte amazônica parceira</div>
-        <div class="n">Arte de Aquino</div>
-        <div class="s">Janaína Almeida de Aquino, artista visual em Belém: ancestralidade, território amazônico e memória em tela.</div>
-      </div>
-      <div class="acts">
-        <a class="btn btn-gold" href="https://artedeaquino.github.io/" target="_blank" rel="noopener">Site da Arte de Aquino</a>
-        <a class="btn btn-ghost" href="#arte-de-aquino">Ver as obras</a>
-      </div>
-    </div>
+    <a class="partner-mini" href="https://adrianapinheirocontabilidade.github.io/" target="_blank" rel="noopener" aria-label="Adriana Pinheiro, contabilidade parceira — abrir o site dela">
+      <span class="seal" aria-hidden="true">AP</span>
+      <span class="txt">
+        <span class="k">Contabilidade parceira</span>
+        <span class="n">Adriana Pinheiro</span>
+      </span>
+      <span class="go" aria-hidden="true">→</span>
+    </a>
+    <a class="partner-mini" href="https://lazuliconsultoria.com.br" target="_blank" rel="noopener" aria-label="Lazúli Consultoria, gestão de pessoas parceira — abrir o site dela">
+      <span class="seal seal-lapis" aria-hidden="true">L</span>
+      <span class="txt">
+        <span class="k">Gestão de pessoas parceira</span>
+        <span class="n">Lazúli Consultoria</span>
+      </span>
+      <span class="go" aria-hidden="true">→</span>
+    </a>
+    <a class="partner-mini" href="https://artedeaquino.github.io/" target="_blank" rel="noopener" aria-label="Arte de Aquino, arte amazônica parceira — abrir o site dela">
+      <span class="seal seal-aquino" aria-hidden="true">AA</span>
+      <span class="txt">
+        <span class="k">Arte amazônica parceira</span>
+        <span class="n">Arte de Aquino</span>
+      </span>
+      <span class="go" aria-hidden="true">→</span>
+    </a>
   </div>
 </div>
 

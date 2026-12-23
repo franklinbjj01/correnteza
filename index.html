@@ -815,3 +815,4 @@ var footer=document.querySelector('footer');if(footer&&footer.parentNode){footer
 })();
 </script>
 <script>(function(){document.querySelectorAll('header *').forEach(function(el){if(el.children.length===0&&el.textContent.trim()==='NEGÓCIOS')el.textContent='CAFÉ E GRÃOS';});})();</script>
+<script>(function(){function rep(t){return t.replace(/Correnteza Negócios/g,'Imperius Café e Grãos').replace(/Correnteza/g,'Imperius');}document.querySelectorAll('[data-wa],[href*="wa.me"]').forEach(function(el){['data-wa','href','aria-label'].forEach(function(at){var v=el.getAttribute(at);if(v)el.setAttribute(at,rep(decodeURIComponent(v)).replace(/ /g,'%20'));});});document.querySelectorAll('footer *').forEach(function(el){if(el.children.length===0&&el.textContent.trim()==='Negócios')el.textContent='Café e Grãos';});})();</script>

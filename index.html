@@ -796,3 +796,22 @@ footer{border-top:1px solid var(--line);padding:56px 0 30px;background:#000}
 <script>
 (function(){var nav=document.querySelector('.ribbon-links');if(!nav||nav.querySelector('a[href*="allinks"]'))return;var a=document.createElement('a');a.href='https://franklinbjj01.github.io/allinks/';a.textContent='👑☕ Imperius Café Grãos';nav.appendChild(a);})();
 </script>
+
+<script>
+(function(){
+document.title='Imperius Café e Grãos';
+var meta=document.querySelector('meta[name="description"]');if(meta)meta.setAttribute('content','Imperius Café e Grãos — cotação 24h de café, açaí e grãos, com painel de mercado, pregão, calculadora e pedido pelo WhatsApp.');
+function rep(t){return t.replace(/PARCEIROS DA CORRENTEZA/g,'PARCEIROS DO IMPERIUS').replace(/Correnteza Negócios/g,'Imperius Café e Grãos').replace(/CORRENTEZA NEGÓCIOS/g,'IMPERIUS CAFÉ E GRÃOS').replace(/Correnteza/g,'Imperius').replace(/CORRENTEZA/g,'IMPERIUS');}
+var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);var nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);nodes.forEach(function(n){n.nodeValue=rep(n.nodeValue);});
+document.querySelectorAll('a[aria-label]').forEach(function(a){a.setAttribute('aria-label',rep(a.getAttribute('aria-label')));});
+document.querySelectorAll('video,iframe[src*="youtube"],iframe[src*="vimeo"]').forEach(function(v){v.remove();});
+var nav=document.querySelector('.ribbon-links');if(nav){nav.querySelectorAll('a[href*="allinks"]').forEach(function(a){a.remove();});}
+if(!document.getElementById('assinatura-discreta')){
+var cafeImg=document.querySelector('img[alt*="Café"]');var src=cafeImg?cafeImg.getAttribute('src'):'';
+var s=document.createElement('section');s.id='assinatura-discreta';s.style.cssText='max-width:760px;margin:34px auto 10px;padding:20px;border-top:1px solid rgba(201,162,39,.22);color:#b8ad93;font-size:.92rem;line-height:1.65;text-align:center';
+s.innerHTML='<p style="letter-spacing:.3em;font-size:.62rem;text-transform:uppercase;color:#8d8268;margin:0 0 14px">Área discreta · Assinatura</p>'+(src?'<img src="'+src+'" alt="Foto do pacote de café Imperius Café e Grãos" style="width:180px;max-width:70%;height:auto;border-radius:14px;border:1px solid rgba(201,162,39,.35);margin:0 auto 14px">':'')+'<p style="margin:0 0 10px"><strong style="color:#e8c766">Café por assinatura: R$ 60/mês</strong> · Assinatura de açaí 5 kg: R$ 165/mês</p><p style="margin:0 0 10px">Café 500 g R$ 65 · Drip R$ 15 · Açaí R$ 35/kg · Kit Ceia R$ 100</p><p style="margin:0 0 10px">Luta Casada Essencial R$ 225 · Família R$ 445 · Academia R$ 945/mês</p><p style="margin:0 0 14px">Atendimento a pregão sob cotação. Use a calculadora de moedas no painel acima e peça direto no WhatsApp.</p><a href="https://wa.me/5591984307299?text=Quero%20assinatura%20Imperius%20Caf%C3%A9%20e%20Gr%C3%A3os" style="display:inline-block;color:#171106;background:linear-gradient(135deg,#f0d48a,#c9a44a);text-decoration:none;font-weight:700;border-radius:999px;padding:12px 20px">Pedir no WhatsApp +55 91 98430-7299</a>';
+var footer=document.querySelector('footer');if(footer&&footer.parentNode){footer.parentNode.insertBefore(s,footer);}else{document.body.appendChild(s);}
+}
+})();
+</script>
+<script>(function(){document.querySelectorAll('header *').forEach(function(el){if(el.children.length===0&&el.textContent.trim()==='NEGÓCIOS')el.textContent='CAFÉ E GRÃOS';});})();</script>

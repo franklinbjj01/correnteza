@@ -43,3 +43,24 @@ section{padding:34px 0}.box{border:1px solid var(--gold);border-radius:14px;padd
 <footer><div class="wrap">Correnteza Negócios · Belém/PA · Pregão e cotação 24h pelo WhatsApp <a href="https://wa.me/5591984307299" target="_blank" rel="noopener">+55 91 98430-7299</a> · <a href="./">Voltar à página principal</a></div></footer>
 </body>
 </html>
+
+<script>
+(function(){
+var s=document.createElement('section');s.id='calculadora';
+s.innerHTML='<div class="box"><div class="kicker">CALCULADORA · PEDIDO DIRETO</div><h2>Calcule e peça direto no WhatsApp</h2><p class="rules">Escolha o lote, ajuste quantidade e valor negociado conforme a disponibilidade. O total é referência para negociação; o fechamento é registrado no WhatsApp.</p>'
++'<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:18px 0">'
++'<label>Lote / produto<select id="c-prod" style="width:100%;padding:12px;margin-top:6px;background:#141210;color:#f3ead8;border:1px solid #3a3226;border-radius:8px"><option value="65" data-u="pacote 500g">Café 500g — ref. R$ 65</option><option value="35" data-u="kg">Açaí — ref. R$ 35/kg</option><option value="1690.16" data-u="saca 60kg">Café arábica — ref. CEPEA</option><option value="824.26" data-u="saca 60kg">Café conilon — ref. CEPEA</option><option value="165.59" data-u="saca 60kg">Soja — ref. CEPEA</option><option value="65.73" data-u="saca 60kg">Milho — ref. CEPEA</option><option value="80.63" data-u="saca 50kg">Arroz — ref. CEPEA</option><option value="0" data-u="unidade">Outro produto</option></select></label>'
++'<label>Quantidade<input id="c-qtd" type="number" min="0" step="any" value="1" style="width:100%;padding:12px;margin-top:6px;background:#141210;color:#f3ead8;border:1px solid #3a3226;border-radius:8px"></label>'
++'<label>Valor unitário negociado (R$)<input id="c-unit" type="number" min="0" step="any" value="65" style="width:100%;padding:12px;margin-top:6px;background:#141210;color:#f3ead8;border:1px solid #3a3226;border-radius:8px"></label>'
++'<label>Entrega / transporte (R$)<input id="c-frete" type="number" min="0" step="any" value="0" style="width:100%;padding:12px;margin-top:6px;background:#141210;color:#f3ead8;border:1px solid #3a3226;border-radius:8px"></label>'
++'<label>Cidade / destino<input id="c-cidade" type="text" placeholder="Ex.: Belém/PA" style="width:100%;padding:12px;margin-top:6px;background:#141210;color:#f3ead8;border:1px solid #3a3226;border-radius:8px"></label></div>'
++'<p style="font-size:22px">Subtotal: <strong id="c-sub">R$ 65,00</strong> &nbsp;·&nbsp; Total estimado: <strong id="c-total" style="color:#e8cf8f">R$ 65,00</strong></p>'
++'<a id="c-pedir" class="btn" target="_blank" rel="noopener" href="#">PEDIDO DIRETO NO WHATSAPP</a></div>';
+var main=document.querySelector('main');var secs=main.querySelectorAll('section');main.insertBefore(s,secs[0]||null);
+var prod=document.getElementById('c-prod'),qtd=document.getElementById('c-qtd'),unit=document.getElementById('c-unit'),frete=document.getElementById('c-frete'),cidade=document.getElementById('c-cidade');
+function brl(v){return v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});}
+function calc(){var q=parseFloat(qtd.value)||0,u=parseFloat(unit.value)||0,f=parseFloat(frete.value)||0;var sub=q*u,tot=sub+f;document.getElementById('c-sub').textContent=brl(sub);document.getElementById('c-total').textContent=brl(tot);var nome=prod.options[prod.selectedIndex].text.split(' — ')[0];var un=prod.options[prod.selectedIndex].getAttribute('data-u');var msg='Olá, Correnteza! Pedido direto pelo pregão: '+nome+' | Quantidade: '+q+' '+un+' | Valor unitário negociado: '+brl(u)+' | Subtotal: '+brl(sub)+' | Entrega/transporte: '+brl(f)+' | Total estimado: '+brl(tot)+' | Cidade/destino: '+(cidade.value||'')+' | Confirmam a disponibilidade e o valor final?';document.getElementById('c-pedir').href='https://wa.me/5591984307299?text='+encodeURIComponent(msg);}
+prod.addEventListener('change',function(){unit.value=prod.value;calc();});
+[qtd,unit,frete,cidade].forEach(function(el){el.addEventListener('input',calc);});calc();
+})();
+</script>

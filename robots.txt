@@ -1,0 +1,23 @@
+# robots.txt — Imperius Café & Grãos (imperiuscafeegraos.com)
+# Preparado em 31/12/2026 para descoberta orgânica em buscadores e IAs.
+# Publicar na RAIZ do site (https://imperiuscafeegraos.com/robots.txt).
+# OpenAI: OAI-SearchBot alimenta as respostas de busca do ChatGPT; GPTBot = treino; ChatGPT-User = visita a pedido do usuário.
+# Google: Googlebot alimenta Busca, AI Overviews e AI Mode; Google-Extended controla uso em treino do Gemini/Vertex (não afeta a Busca).
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: *
+Allow: /
